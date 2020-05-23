@@ -1,4 +1,5 @@
-PCR 2.0 recently went GA. Along with major internal changes, there were a few breaking API changes done.\
+PCR 2.0 recently went GA. Along with major internal changes, there were a few breaking API changes done.
+
 ## Internal Changes
 
 * Moved to typescript
